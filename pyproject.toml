@@ -1,0 +1,23 @@
+[project]
+name = "generador-apuntes"
+version = "0.1.0"
+description = "Generador de apuntes de filosofía desde PDFs"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf",
+    "openai",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "pypdf",
+    "markdown-it-py",
+    "weasyprint",
+    "python-dotenv",
+    "httpx",
+]
+
+[project.scripts]
+gen-apuntes = "src.main:main"
+
+[tool.uv]
+dev-dependencies = []

@@ -1,0 +1,10 @@
+pymupdf
+openai
+fastapi
+uvicorn
+python-multipart
+pypdf
+markdown-it-py
+weasyprint
+python-dotenv
+httpx
